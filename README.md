@@ -30,7 +30,7 @@ Theo tôi, trong 10 năm tới, **lập trình di động chắc chắn sẽ ti�
 
 Ảnh minh họa UI mẫu (theo đề bài):
 
-![UI Sample]([https://github.com/itkhair05/bt01-ltdd/blob/main/Screenshot.png?raw=true](https://github.com/VanTruong475/bttuan1/blob/main/Screenshot%202025-10-01%20155225.png))
+![UI Sample](https://github.com/VanTruong475/bttuan1/blob/main/Screenshot%202025-10-01%20155225.png?raw=true)
 
 Ứng dụng đã được lập trình bằng **Kotlin + Jetpack Compose** và toàn bộ mã nguồn đã được đẩy lên GitHub trong repo này.
 
